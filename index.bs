@@ -127,7 +127,7 @@ describes the device's physical orientation in relation to the <a>Earth's refere
 
 Other subclasses describe the orientation in relation to other stationary
 directions, such as true north, or non stationary directions, like in
-relation to a devices own z-position, drifting towards its latest most stable
+relation to a device's own z-position, drifting towards its latest most stable
 z-position.
 
 The data provided by the {{OrientationSensor}} subclasses are similar to data from
